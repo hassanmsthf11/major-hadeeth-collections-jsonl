@@ -40,7 +40,7 @@ Each file `.jsonl` contains lines of JSON objects:
 ```
 
 ## Request for Dua
-I ask Allah (`Subhanahu Wa Ta'ala`) to accept this humble effort and make it a means of benefit for the Ummah. Please include the author (**Hassan Musthafa**) and all those who contributed to this work in your righteous Duas. May Allah make it a Sadaqah Jariyah (continuous charity) and a source of guidance for all.
+I ask Allah (`Subhanahu Wa Ta'ala`) to accept this humble effort and make it a means of benefit for the Ummah. Please include me in your righteous Duas. May Allah make it a Sadaqah Jariyah (continuous charity) and a source of guidance for all.
 
 ---
 *Extracted and structured using AI-assisted tools for the Sake of Allah.*
